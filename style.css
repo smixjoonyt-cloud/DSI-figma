@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    transition: all ease-in-out 0.3s;
+}
+header{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 1px 4px 0px #00000040;
+
+}
+nav{
+    display: flex;
+    width: 70%;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    
+}
+ul{
+    display: flex;
+    gap: 20px;
+    width: 40%;
+    margin: auto;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+    color: aquamarine;
+}
+li a{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    color: #1F2E35CC;
+}
+.icons{
+    gap: 20px;
+    display: flex;
+    
+}
+i, img{
+    cursor: pointer;
+}
+i:hover{
+    color: aquamarine;
+}
+.sec1{
+    width: 70%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+    margin-top: 10%;
+}
+.left{
+    width: 49%;
+    height: 40vh;
+}
+.right{
+    width: 10%;
+    height: 50vh;
+}
+.left h1{
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 48px;
+    color: #000;
+
+}
+.left h2{
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 48px;
+    color: red;
+}
+.left p{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    color: #30444E;    
+}
+.left button{
+    width: 161px;
+    height: 53px;
+    
+    border-radius: 4px;
+    border: none;
+    box-shadow: 1px 2px 4px 0px #00000040;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(199, 87, 139, 1) 56%, rgba(237, 101, 83, 1) 100%);
+}
+.left button:hover{
+    opacity: 0.8;
+}
+.sec2{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-top: 15%;
+    background-color: #F6F6F6;
+    gap: 600px;
+}
+.left1{
+    width: 0%;
+    height: auto;
+    
+}
+.right1{
+    width: 50%;
+    
+}
+.text h1{
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+}
+.text .h2{
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 32px;
+    color: red;
+}
+.text{
+    display: flex;
+    gap: 10px;
+    width: 454px;
+}
+.right1 p{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    color: black;
+}
+p{
+    width: 500px;
+    
+}
+p span{
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    color: red;
+}
